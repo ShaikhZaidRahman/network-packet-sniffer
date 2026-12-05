@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pktsniffer"
+version = "1.0.0"
+description = "Dependency-free raw-socket packet sniffer that decodes IP/TCP/UDP/ICMP and logs traffic statistics"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: POSIX :: Linux",
+    "Operating System :: Microsoft :: Windows",
+    "Topic :: System :: Networking :: Monitoring",
+]
+dependencies = []
+
+[project.scripts]
+pktsniffer = "pktsniffer.cli:main"
+
+[tool.setuptools]
+packages = ["pktsniffer"]

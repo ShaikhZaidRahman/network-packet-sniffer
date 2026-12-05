@@ -1,0 +1,51 @@
+{
+  "started_at": 1792944296.8479726,
+  "duration_s": 7.502,
+  "packets": 46,
+  "bytes": 2588,
+  "payload_bytes": 556,
+  "packets_per_s": 6.13,
+  "bits_per_s": 2759.94,
+  "min_packet_size": 38,
+  "max_packet_size": 124,
+  "ignored_frames": 0,
+  "filtered_packets": 0,
+  "protocols": {
+    "TCP": {
+      "packets": 30,
+      "bytes": 1950
+    },
+    "UDP": {
+      "packets": 10,
+      "bytes": 380
+    },
+    "ICMP": {
+      "packets": 6,
+      "bytes": 258
+    }
+  },
+  "ip_versions": {
+    "IPv4": 46
+  },
+  "top_sources_bytes": {
+    "127.0.0.1": 2588
+  },
+  "top_destinations_bytes": {
+    "127.0.0.1": 2588
+  },
+  "top_destination_ports": {
+    "TCP/8080": 15,
+    "TCP/60134": 5,
+    "TCP/60144": 5,
+    "TCP/60160": 5,
+    "UDP/5300": 5,
+    "UDP/53738": 5
+  },
+  "tcp_flag_combinations": {
+    "ACK": 12,
+    "PSH,ACK": 6,
+    "FIN,ACK": 6,
+    "SYN": 3,
+    "SYN,ACK": 3
+  }
+}

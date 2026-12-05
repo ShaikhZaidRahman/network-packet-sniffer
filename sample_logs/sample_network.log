@@ -1,0 +1,87 @@
+2026-10-25 16:04:56.854 | INFO    | Capture started on lo | filters: protocols=any ports=any hosts=any
+2026-10-25 16:04:58.835 | INFO    | TCP    127.0.0.1:60134 -> 127.0.0.1:8080 len=60 ttl=64 flags=SYN payload=0B
+2026-10-25 16:04:58.835 | INFO    | TCP    127.0.0.1:8080 -> 127.0.0.1:60134 len=60 ttl=64 flags=SYN,ACK payload=0B
+2026-10-25 16:04:58.835 | INFO    | TCP    127.0.0.1:60134 -> 127.0.0.1:8080 len=52 ttl=64 flags=ACK payload=0B
+2026-10-25 16:04:58.835 | INFO    | TCP    127.0.0.1:60134 -> 127.0.0.1:8080 len=94 ttl=64 flags=PSH,ACK payload=42B hex=47 45 54 20 2f 69 74 65 6d 2f 30 20 48 54 54 50 2f 31 2e 31 0d 0a 48 6f 73 74 3a 20 64 65 6d 6f ascii=|GET /item/0 HTTP/1.1..Host: demo|
+2026-10-25 16:04:58.835 | INFO    | TCP    127.0.0.1:8080 -> 127.0.0.1:60134 len=52 ttl=64 flags=ACK payload=0B
+2026-10-25 16:04:58.835 | INFO    | TCP    127.0.0.1:8080 -> 127.0.0.1:60134 len=124 ttl=64 flags=PSH,ACK payload=72B hex=48 54 54 50 2f 31 2e 31 20 32 30 30 20 4f 4b 0d 0a 43 6f 6e 74 65 6e 74 2d 4c 65 6e 67 74 68 3a ascii=|HTTP/1.1 200 OK..Content-Length:|
+2026-10-25 16:04:58.835 | INFO    | TCP    127.0.0.1:60134 -> 127.0.0.1:8080 len=52 ttl=64 flags=ACK payload=0B
+2026-10-25 16:04:58.835 | INFO    | TCP    127.0.0.1:8080 -> 127.0.0.1:60134 len=52 ttl=64 flags=FIN,ACK payload=0B
+2026-10-25 16:04:58.835 | INFO    | TCP    127.0.0.1:60134 -> 127.0.0.1:8080 len=52 ttl=64 flags=FIN,ACK payload=0B
+2026-10-25 16:04:58.836 | INFO    | TCP    127.0.0.1:8080 -> 127.0.0.1:60134 len=52 ttl=64 flags=ACK payload=0B
+2026-10-25 16:04:59.036 | INFO    | TCP    127.0.0.1:60144 -> 127.0.0.1:8080 len=60 ttl=64 flags=SYN payload=0B
+2026-10-25 16:04:59.036 | INFO    | TCP    127.0.0.1:8080 -> 127.0.0.1:60144 len=60 ttl=64 flags=SYN,ACK payload=0B
+2026-10-25 16:04:59.036 | INFO    | TCP    127.0.0.1:60144 -> 127.0.0.1:8080 len=52 ttl=64 flags=ACK payload=0B
+2026-10-25 16:04:59.037 | INFO    | TCP    127.0.0.1:60144 -> 127.0.0.1:8080 len=94 ttl=64 flags=PSH,ACK payload=42B hex=47 45 54 20 2f 69 74 65 6d 2f 31 20 48 54 54 50 2f 31 2e 31 0d 0a 48 6f 73 74 3a 20 64 65 6d 6f ascii=|GET /item/1 HTTP/1.1..Host: demo|
+2026-10-25 16:04:59.037 | INFO    | TCP    127.0.0.1:8080 -> 127.0.0.1:60144 len=52 ttl=64 flags=ACK payload=0B
+2026-10-25 16:04:59.037 | INFO    | TCP    127.0.0.1:8080 -> 127.0.0.1:60144 len=124 ttl=64 flags=PSH,ACK payload=72B hex=48 54 54 50 2f 31 2e 31 20 32 30 30 20 4f 4b 0d 0a 43 6f 6e 74 65 6e 74 2d 4c 65 6e 67 74 68 3a ascii=|HTTP/1.1 200 OK..Content-Length:|
+2026-10-25 16:04:59.037 | INFO    | TCP    127.0.0.1:60144 -> 127.0.0.1:8080 len=52 ttl=64 flags=ACK payload=0B
+2026-10-25 16:04:59.037 | INFO    | TCP    127.0.0.1:8080 -> 127.0.0.1:60144 len=52 ttl=64 flags=FIN,ACK payload=0B
+2026-10-25 16:04:59.037 | INFO    | TCP    127.0.0.1:60144 -> 127.0.0.1:8080 len=52 ttl=64 flags=FIN,ACK payload=0B
+2026-10-25 16:04:59.037 | INFO    | TCP    127.0.0.1:8080 -> 127.0.0.1:60144 len=52 ttl=64 flags=ACK payload=0B
+2026-10-25 16:04:59.237 | INFO    | TCP    127.0.0.1:60160 -> 127.0.0.1:8080 len=60 ttl=64 flags=SYN payload=0B
+2026-10-25 16:04:59.237 | INFO    | TCP    127.0.0.1:8080 -> 127.0.0.1:60160 len=60 ttl=64 flags=SYN,ACK payload=0B
+2026-10-25 16:04:59.237 | INFO    | TCP    127.0.0.1:60160 -> 127.0.0.1:8080 len=52 ttl=64 flags=ACK payload=0B
+2026-10-25 16:04:59.238 | INFO    | TCP    127.0.0.1:60160 -> 127.0.0.1:8080 len=94 ttl=64 flags=PSH,ACK payload=42B hex=47 45 54 20 2f 69 74 65 6d 2f 32 20 48 54 54 50 2f 31 2e 31 0d 0a 48 6f 73 74 3a 20 64 65 6d 6f ascii=|GET /item/2 HTTP/1.1..Host: demo|
+2026-10-25 16:04:59.238 | INFO    | TCP    127.0.0.1:8080 -> 127.0.0.1:60160 len=52 ttl=64 flags=ACK payload=0B
+2026-10-25 16:04:59.238 | INFO    | TCP    127.0.0.1:8080 -> 127.0.0.1:60160 len=124 ttl=64 flags=PSH,ACK payload=72B hex=48 54 54 50 2f 31 2e 31 20 32 30 30 20 4f 4b 0d 0a 43 6f 6e 74 65 6e 74 2d 4c 65 6e 67 74 68 3a ascii=|HTTP/1.1 200 OK..Content-Length:|
+2026-10-25 16:04:59.238 | INFO    | TCP    127.0.0.1:60160 -> 127.0.0.1:8080 len=52 ttl=64 flags=ACK payload=0B
+2026-10-25 16:04:59.238 | INFO    | TCP    127.0.0.1:8080 -> 127.0.0.1:60160 len=52 ttl=64 flags=FIN,ACK payload=0B
+2026-10-25 16:04:59.238 | INFO    | TCP    127.0.0.1:60160 -> 127.0.0.1:8080 len=52 ttl=64 flags=FIN,ACK payload=0B
+2026-10-25 16:04:59.238 | INFO    | TCP    127.0.0.1:8080 -> 127.0.0.1:60160 len=52 ttl=64 flags=ACK payload=0B
+2026-10-25 16:04:59.438 | INFO    | UDP    127.0.0.1:53738 -> 127.0.0.1:5300 len=38 ttl=64 payload=10B hex=75 64 70 2d 64 65 6d 6f 2d 30 ascii=|udp-demo-0|
+2026-10-25 16:04:59.439 | INFO    | UDP    127.0.0.1:5300 -> 127.0.0.1:53738 len=38 ttl=64 payload=10B hex=30 2d 6f 6d 65 64 2d 70 64 75 ascii=|0-omed-pdu|
+2026-10-25 16:04:59.539 | INFO    | UDP    127.0.0.1:53738 -> 127.0.0.1:5300 len=38 ttl=64 payload=10B hex=75 64 70 2d 64 65 6d 6f 2d 31 ascii=|udp-demo-1|
+2026-10-25 16:04:59.539 | INFO    | UDP    127.0.0.1:5300 -> 127.0.0.1:53738 len=38 ttl=64 payload=10B hex=31 2d 6f 6d 65 64 2d 70 64 75 ascii=|1-omed-pdu|
+2026-10-25 16:04:59.640 | INFO    | UDP    127.0.0.1:53738 -> 127.0.0.1:5300 len=38 ttl=64 payload=10B hex=75 64 70 2d 64 65 6d 6f 2d 32 ascii=|udp-demo-2|
+2026-10-25 16:04:59.640 | INFO    | UDP    127.0.0.1:5300 -> 127.0.0.1:53738 len=38 ttl=64 payload=10B hex=32 2d 6f 6d 65 64 2d 70 64 75 ascii=|2-omed-pdu|
+2026-10-25 16:04:59.741 | INFO    | UDP    127.0.0.1:53738 -> 127.0.0.1:5300 len=38 ttl=64 payload=10B hex=75 64 70 2d 64 65 6d 6f 2d 33 ascii=|udp-demo-3|
+2026-10-25 16:04:59.741 | INFO    | UDP    127.0.0.1:5300 -> 127.0.0.1:53738 len=38 ttl=64 payload=10B hex=33 2d 6f 6d 65 64 2d 70 64 75 ascii=|3-omed-pdu|
+2026-10-25 16:04:59.841 | INFO    | UDP    127.0.0.1:53738 -> 127.0.0.1:5300 len=38 ttl=64 payload=10B hex=75 64 70 2d 64 65 6d 6f 2d 34 ascii=|udp-demo-4|
+2026-10-25 16:04:59.842 | INFO    | UDP    127.0.0.1:5300 -> 127.0.0.1:53738 len=38 ttl=64 payload=10B hex=34 2d 6f 6d 65 64 2d 70 64 75 ascii=|4-omed-pdu|
+2026-10-25 16:04:59.942 | INFO    | ICMP   127.0.0.1 -> 127.0.0.1 len=43 ttl=64 type=8 code=0 payload=19B hex=42 42 00 00 70 6b 74 73 6e 69 66 66 65 72 2d 64 65 6d 6f ascii=|BB..pktsniffer-demo|
+2026-10-25 16:04:59.942 | INFO    | ICMP   127.0.0.1 -> 127.0.0.1 len=43 ttl=64 type=0 code=0 payload=19B hex=42 42 00 00 70 6b 74 73 6e 69 66 66 65 72 2d 64 65 6d 6f ascii=|BB..pktsniffer-demo|
+2026-10-25 16:05:00.143 | INFO    | ICMP   127.0.0.1 -> 127.0.0.1 len=43 ttl=64 type=8 code=0 payload=19B hex=42 42 00 01 70 6b 74 73 6e 69 66 66 65 72 2d 64 65 6d 6f ascii=|BB..pktsniffer-demo|
+2026-10-25 16:05:00.143 | INFO    | ICMP   127.0.0.1 -> 127.0.0.1 len=43 ttl=64 type=0 code=0 payload=19B hex=42 42 00 01 70 6b 74 73 6e 69 66 66 65 72 2d 64 65 6d 6f ascii=|BB..pktsniffer-demo|
+2026-10-25 16:05:00.343 | INFO    | ICMP   127.0.0.1 -> 127.0.0.1 len=43 ttl=64 type=8 code=0 payload=19B hex=42 42 00 02 70 6b 74 73 6e 69 66 66 65 72 2d 64 65 6d 6f ascii=|BB..pktsniffer-demo|
+2026-10-25 16:05:00.343 | INFO    | ICMP   127.0.0.1 -> 127.0.0.1 len=43 ttl=64 type=0 code=0 payload=19B hex=42 42 00 02 70 6b 74 73 6e 69 66 66 65 72 2d 64 65 6d 6f ascii=|BB..pktsniffer-demo|
+2026-10-25 16:05:01.345 | INFO    | ==== Traffic summary (interim) ====
+2026-10-25 16:05:01.345 | INFO    | Duration       : 4.5 s
+2026-10-25 16:05:01.345 | INFO    | Packets        : 46 (10.2 pkt/s)
+2026-10-25 16:05:01.345 | INFO    | Bytes          : 2.5 KiB (4.6 kbit/s)
+2026-10-25 16:05:01.345 | INFO    | Packet size    : avg 56 B, min 38, max 124
+2026-10-25 16:05:01.345 | INFO    | Payload bytes  : 556 B
+2026-10-25 16:05:01.345 | INFO    | Not decoded    : 0 (non-IP/malformed), filtered out: 0
+2026-10-25 16:05:01.345 | INFO    | Protocols      : TCP 30 (65.2%, 1.9 KiB), UDP 10 (21.7%, 380 B), ICMP 6 (13.0%, 258 B)
+2026-10-25 16:05:01.345 | INFO    | Top sources (bytes, top 5):
+2026-10-25 16:05:01.345 | INFO    |   127.0.0.1                                2.5 KiB
+2026-10-25 16:05:01.345 | INFO    | Top destinations (bytes, top 5):
+2026-10-25 16:05:01.345 | INFO    |   127.0.0.1                                2.5 KiB
+2026-10-25 16:05:01.345 | INFO    | Top destination ports (packets, top 5):
+2026-10-25 16:05:01.345 | INFO    |   TCP/8080                                 15
+2026-10-25 16:05:01.345 | INFO    |   TCP/60134                                5
+2026-10-25 16:05:01.345 | INFO    |   TCP/60144                                5
+2026-10-25 16:05:01.345 | INFO    |   TCP/60160                                5
+2026-10-25 16:05:01.345 | INFO    |   UDP/5300                                 5
+2026-10-25 16:05:01.346 | INFO    | TCP flags      : ACK 12, PSH,ACK 6, FIN,ACK 6, SYN 3, SYN,ACK 3
+2026-10-25 16:05:04.350 | INFO    | Capture stopped
+2026-10-25 16:05:04.350 | INFO    | ==== Traffic summary (final) ====
+2026-10-25 16:05:04.350 | INFO    | Duration       : 7.5 s
+2026-10-25 16:05:04.350 | INFO    | Packets        : 46 (6.1 pkt/s)
+2026-10-25 16:05:04.350 | INFO    | Bytes          : 2.5 KiB (2.8 kbit/s)
+2026-10-25 16:05:04.350 | INFO    | Packet size    : avg 56 B, min 38, max 124
+2026-10-25 16:05:04.350 | INFO    | Payload bytes  : 556 B
+2026-10-25 16:05:04.350 | INFO    | Not decoded    : 0 (non-IP/malformed), filtered out: 0
+2026-10-25 16:05:04.350 | INFO    | Protocols      : TCP 30 (65.2%, 1.9 KiB), UDP 10 (21.7%, 380 B), ICMP 6 (13.0%, 258 B)
+2026-10-25 16:05:04.350 | INFO    | Top sources (bytes, top 5):
+2026-10-25 16:05:04.350 | INFO    |   127.0.0.1                                2.5 KiB
+2026-10-25 16:05:04.350 | INFO    | Top destinations (bytes, top 5):
+2026-10-25 16:05:04.350 | INFO    |   127.0.0.1                                2.5 KiB
+2026-10-25 16:05:04.350 | INFO    | Top destination ports (packets, top 5):
+2026-10-25 16:05:04.350 | INFO    |   TCP/8080                                 15
+2026-10-25 16:05:04.350 | INFO    |   TCP/60134                                5
+2026-10-25 16:05:04.350 | INFO    |   TCP/60144                                5
+2026-10-25 16:05:04.350 | INFO    |   TCP/60160                                5
+2026-10-25 16:05:04.350 | INFO    |   UDP/5300                                 5
+2026-10-25 16:05:04.350 | INFO    | TCP flags      : ACK 12, PSH,ACK 6, FIN,ACK 6, SYN 3, SYN,ACK 3
+2026-10-25 16:05:04.351 | INFO    | Statistics written to sample_logs/sample_stats.json
